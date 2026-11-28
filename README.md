@@ -59,9 +59,8 @@ Removing a plugin is the same edit with the entry deleted; keep the file sorted 
 ## Why a separate repository
 
 The index used to live inside `dsh-cookie-autoclean/market/index.json`, which meant adding
-a second plugin touched an unrelated plugin's release flow. This repository is the
-canonical index now; the copy in that repository is a legacy mirror kept for anyone who
-already configured its URL.
+a second plugin touched an unrelated plugin's release flow. This repository is the canonical
+index now; that file is back to listing only the plugin it ships with.
 
 ## Validation
 
